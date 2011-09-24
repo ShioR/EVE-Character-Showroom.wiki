@@ -1,0 +1,1 @@
+Welcome to the EVE-Character-Showroom wiki!
