@@ -18,7 +18,7 @@ Use whatever you normally would to create a new database for use to use, obvious
 ### Install.php   
 
  * Navigate to yoursite.com/install.php and follow the instructions on screen. This will guide you through the initial setup, edit the eveconfig.php file, add data to the MySQL database and add the first characters to the database.
- * Open up eveconfig/eveconfig.php with a text editor and edit line 48 `define('_DOMAIN', '!http://dom.ain/');` with the appropriate domain name for your site, make sure not to forget to add the trailing slash!
+ * Open up eveconfig/eveconfig.php with a text editor and check through the database connection details and check your domain has a trailing slash!
  * Also check line 50 `define('_XMLPATH', '/xmlcache');` to make sure that the path is correct for the cron jobs. This must be the full path, e.g. /home/User/xmlcache.
 
 
