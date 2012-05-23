@@ -25,7 +25,7 @@ Use whatever you normally would to create a new database for use to use, obvious
  * Also check line 50 `define('_XMLPATH', '/path/to/cron/cache/folder');` to make sure that the path is correct for the cron jobs. This must be the full path, e.g. /home/User/xmlcache. _Try to keep this away from public eyes since it contains raw XML files from the EVE API. Above your webroot folder will normally be fine._
 
 ### Download large images
- * Download the 384x384 images from [here](http://dl.txsi.co.uk/384_ships_crucible.tar)
+ * Download the 384x384 images from [here](http://dl.txsi.co.uk/384_ships_inferno.tar)
  * Extract these into imgs/ships/384_384 folder. Placing the archive in the root (/) folder and extracting from there should do this automatically.
    
 
