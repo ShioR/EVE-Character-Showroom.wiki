@@ -20,10 +20,6 @@ Use whatever you normally would to create a new database for use to use, obvious
  * Navigate to yoursite.com/install.php and follow the instructions on screen. This will guide you through the initial setup, edit the eveconfig.php file, add data to the MySQL database and add the first characters to the database.
  * Open up eveconfig/eveconfig.php with a text editor and check through the database connection details and check your domain has a trailing slash!
  * Also check line 50 `define('_XMLPATH', '/path/to/cron/cache/folder');` to make sure that the path is correct for the cron jobs. This must be the full path, e.g. /home/User/xmlcache. _Try to keep this away from public eyes since it contains raw XML files from the EVE API. Above your webroot folder will normally be fine._
-
-### Download large images
- * Download the 384x384 images from [here](https://github.com/downloads/ShioR/EVE-Character-Showroom/384_ships_inferno.tar)
- * Extract these into imgs/ships/384_384 folder. Placing the archive in the root (/) folder and extracting from there should do this automatically.
    
 
 ### Cron job setup
