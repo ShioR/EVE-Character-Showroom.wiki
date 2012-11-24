@@ -31,9 +31,3 @@ An example of what to place in the 'command' section of the cpanel interface, wh
 `php /home/user/public_html/cron/cronName.php`
 
 These should be run once per hour.
-
-**Please note that in order to use these, your SQL user must have the [FILE](http://dev.mysql.com/doc/refman/5.1/en/privileges-provided.html#priv_file) privilege. The file must be readable by all and its size less than [max_allowed_packet](http://dev.mysql.com/doc/refman/5.1/en/server-system-variables.html#sysvar_max_allowed_packet) bytes. If the [secure_file_priv](http://dev.mysql.com/doc/refman/5.1/en/server-system-variables.html#sysvar_secure_file_priv) system variable is set to a nonempty directory name, the file to be loaded must be located in that directory.**
-
-If the file does not exist or cannot be read because one of the preceding conditions is not satisfied the cron job will fail.
-
-**You'll also need to check that your path is accurate in eveconfig/eveconfig.php (line 50) and that you have created the 5 folders needed there, "characterinfo", "charactersheet", "queue", "standings" and "training". All of these folders, and the /xmlcache folder need at least "666" permissions.**
