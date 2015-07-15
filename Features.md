@@ -5,8 +5,6 @@
 
  * **Ships Page** - Users then may click the ship link in the main header bar to go to the ships page where they can see all the ships that the character can fly, split into their race and class groups. Tech 2, Tech 3 and Faction Navy ships have their coloured corner showing, for quick at-a-glance viewing. Pirate Faction ships have their own group. A brief hover over a ship will reveal its name, and a click with take you to a 3D model viewer of the ship.
 
- * **Stats** - The pilots with the most skillpoints may be shown by navigating down to the footer and clicking on the "Top SP" link.
-
  * **Settings Page** - This can be accessed via the link next to the Date of Birth information on a characters main information table and allows a user to update their API key and their characters display settings (Show on the main page or not). Users need to authenticate themselves using their old API Key and userID or their userID, API Key and Character name depending on what information they wish to update.
 
  * **Forum Signatures** - This page can be accessed from the main header as per the skills, ships and certificates pages and displays some signature options for a character showing a few bits of information regarding their training. 
