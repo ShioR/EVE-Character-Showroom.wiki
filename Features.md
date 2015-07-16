@@ -7,4 +7,4 @@
 
  * **Settings Page** - This can be accessed via the link next to the Date of Birth information on a characters main information table and allows a user to update their API key and their characters display settings (Show on the main page or not). Users need to authenticate themselves using their old API Key and userID or their userID, API Key and Character name depending on what information they wish to update.
 
- * **Forum Signatures** - This page can be accessed from the main header as per the skills, ships and certificates pages and displays some signature options for a character showing a few bits of information regarding their training. 
+ * **Forum Signatures** - This page can be accessed from the main header as per the skills and ships pages and displays some signature options for a character showing a few bits of information regarding their training. 
