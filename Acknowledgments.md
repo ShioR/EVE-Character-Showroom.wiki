@@ -1,6 +1,6 @@
 ### People
 
-For the base of this application and some extra hints along the way - [DeTox MinRohim](http://eve.onewayweb.com/).  
+For the bulk of this application and some extra hints along the way - [DeTox MinRohim](http://eve.onewayweb.com/).  
 For keeping his site alive long enough to give me some 'assistance' ;) - Ryushe.  
 For feeding me just enough hints to crack the whip on some issues - [Chribba](http://omg.la/bs/).
 
