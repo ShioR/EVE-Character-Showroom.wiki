@@ -7,7 +7,7 @@ For feeding me just enough hints to crack the whip on some issues - [Chribba](ht
  
 ### Software
 
-**Editors** - [Textmate](http://macromates.com/), [Notepad2](http://www.flos-freeware.ch/notepad2.html), [Navicat](http://www.navicat.com)   
+**Editors** - [Textmate](http://macromates.com/), [Notepad2](http://www.flos-freeware.ch/notepad2.html), [Brackets](http://brackets.io/), [Navicat](http://www.navicat.com)   
 **FTP** - [Cyberduck](http://cyberduck.ch/), [SmartFTP](http://www.smartftp.com/)   
 **Other** [PHP](http://www.php.net/), [MySQL](http://www.mysql.com/), [Apache](http://www.apache.org/), [Nginx](http://nginx.org/en/), [jQuery](http://jquery.com/), [Smarty](http://www.smarty.net/)  
 
