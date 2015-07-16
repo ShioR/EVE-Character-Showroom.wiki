@@ -9,6 +9,10 @@ Source code can be obtained via two methods, downloading an archived version is 
    * [Download tar.gz](https://github.com/ShioR/EVE-Character-Showroom/tarball/master)
    * [Download zip](https://github.com/ShioR/EVE-Character-Showroom/zipball/master)
 
+ * Clone me
+   * [.git](https://github.com/ShioR/EVE-Character-Showroom.git)
+   * [GitHub Windows](github-windows://openRepo/https://github.com/ShioR/EVE-Character-Showroom) 
+
 
 ### Create a MySQL Database    
 
