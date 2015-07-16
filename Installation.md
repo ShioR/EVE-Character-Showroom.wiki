@@ -1,5 +1,5 @@
 **_Note_**   
-_**Please do not install this in a directory** (http://example.com/evecs). **Instead, use a sub-domain **(http://evecs.example.com) **or a new domain** (http://example.com)_
+_**Please do not install this in a directory** (http://example.com/evecs). **Instead, use a sub-domain**(http://evecs.example.com) **or a new domain** (http://example.com)_
 
 ### Getting the source
    
