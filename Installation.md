@@ -3,33 +3,37 @@ _**Please do not install this in a directory** (http://example.com/evecs). **Ins
 
 ### Getting the source
    
-Source code can be obtained via two methods, downloading an archived version is more than likely easier though.
+Source code can be obtained via two methods;
 
  * Archived versions
    * [Download tar.gz](https://github.com/ShioR/EVE-Character-Showroom/tarball/master)
    * [Download zip](https://github.com/ShioR/EVE-Character-Showroom/zipball/master)
 
- * Clone me
-   * [.git](https://github.com/ShioR/EVE-Character-Showroom.git)
-   * [GitHub Windows](github-windows://openRepo/https://github.com/ShioR/EVE-Character-Showroom) 
+ * Clone
+   * [https://clone.git](https://github.com/ShioR/EVE-Character-Showroom.git)    
+   * [GitHub for Mac](github-mac://openRepo/https://github.com/ShioR/EVE-Character-Showroom) 
+   * [GitHub for Windows](github-windows://openRepo/https://github.com/ShioR/EVE-Character-Showroom)
 
 
 ### Create a MySQL Database    
 
-Use whatever you normally would to create a new database for use to use, obviously make a note of the name and the password you choose since you'll be needing them shortly.
+Use whatever you normally would to create a new database, obviously make a note of the database name, username and the password you used since you'll be needing them shortly.  
+_Versions before 5.5 are no longer supported and may not work with some of the functions._
 
 
-### Install.php   
+### Installation  
+  
+ * Navigate to `yoursite.com/install/install.php` and follow the instructions on screen. This will guide you through the initial setup, edit the `config.php` file, add data to the MySQL database and add the first characters to the database.  
+    
+  _If you receive this error - `Fatal error: Smarty error: unable to write to $compile_dir` you need to set the permissions on the folder to **777**._
 
- * Navigate to yoursite.com/install.php and follow the instructions on screen. This will guide you through the initial setup, edit the eveconfig.php file, add data to the MySQL database and add the first characters to the database.
- * Open up eveconfig/eveconfig.php with a text editor and check through the database connection details and check your domain has a trailing slash!
+ * Open up `includes/config.php` with a text editor and check through the database connection details and check your domain has a trailing slash!  
+  
+* That _should_ be it. Visit `http://yoursite.com` and have a look around!
    
 
 ### Cron job setup
-If using the cron version you'll need to setup these to run automatically. These are found in the 'cron/' folder and should all be given '755' permissions so that they can be executed.
-
-An example of what to place in the 'command' section of the cpanel interface, which might work for other control panels is below.
-
+You'll need to setup these to run automatically. These are found in the `'includes/cron/'` folder and should all be given '755' permissions so that they can be executed.
 
 `php /home/user/public_html/cron/cronName.php`
 
