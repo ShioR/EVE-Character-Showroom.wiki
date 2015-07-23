@@ -1,5 +1,6 @@
-**_Note_**   
-_**Please do not install this in a directory** (http://example.com/evecs). **Instead, use a sub-domain** (http://evecs.example.com) **or a new domain** (http://example.com)_
+_**Note:** `Please do not install this in a directory (http://example.com/evecs). Instead, use a sub-domain (http://evecs.example.com) or a new domain (http://example.com)`_    
+  
+*Installing locally?* [See here](https://github.com/ShioR/EVE-Character-Showroom/wiki/'local'-installation) 
 
 ### Getting the source
    
@@ -9,8 +10,7 @@ Source code can be obtained via two methods;
    * [Download tar.gz](https://github.com/ShioR/EVE-Character-Showroom/tarball/master)
    * [Download zip](https://github.com/ShioR/EVE-Character-Showroom/zipball/master)
 
- * Clone
-   * [https://clone.git](https://github.com/ShioR/EVE-Character-Showroom.git)    
+ * Clone 
    * [GitHub for Mac](github-mac://openRepo/https://github.com/ShioR/EVE-Character-Showroom) 
    * [GitHub for Windows](github-windows://openRepo/https://github.com/ShioR/EVE-Character-Showroom)
 
