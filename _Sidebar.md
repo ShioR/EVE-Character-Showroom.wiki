@@ -1,0 +1,5 @@
+* [Wiki Home](https://github.com/ShioR/EVE-Character-Showroom/wiki)   
+* [Features](https://github.com/ShioR/EVE-Character-Showroom/wiki/Features)   
+* [Installation](https://github.com/ShioR/EVE-Character-Showroom/wiki/Installation)   
+  * [Local (IP address) installation](https://github.com/ShioR/EVE-Character-Showroom/wiki/'local'-installation)   
+* [Acknowledgments](https://github.com/ShioR/EVE-Character-Showroom/wiki/Acknowledgments)
