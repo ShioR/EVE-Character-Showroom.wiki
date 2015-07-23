@@ -33,9 +33,6 @@ _If you receive this error - `Fatal error: Smarty error: unable to write to $com
 * That _should_ be it. Visit `http://yoursite.com` and have a look around!
    
 
-### Cron job setup
-You'll need to setup these to run automatically. These are found in the `'includes/cron/'` folder and should all be given '755' permissions so that they can be executed.
+### Cron job setup  
 
-`php /home/user/public_html/cron/cronName.php`
-
-These should be run once per hour.
+**Please speak to me first! You need to modify the core files!**
