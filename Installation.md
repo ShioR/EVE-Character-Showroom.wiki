@@ -23,9 +23,10 @@ _Versions before 5.5 are no longer supported and may not work with some of the f
 
 ### Installation  
   
- * Navigate to `yoursite.com/install/install.php` and follow the instructions on screen. This will guide you through the initial setup, edit the `config.php` file, add data to the MySQL database and add the first characters to the database.  
+ * Navigate to `yoursite.com/install/install.php` and follow the instructions on screen. This will guide you through the initial setup, edit the `config.php` file, add the tables and data to the MySQL database and add the first characters to the database.  
     
-  _If you receive this error - `Fatal error: Smarty error: unable to write to $compile_dir` you need to set the permissions on the folder to **777**._
+ **Note:**
+_If you receive this error - `Fatal error: Smarty error: unable to write to $compile_dir` you need to set the permissions on the folder to **777**._
 
  * Open up `includes/config.php` with a text editor and check through the database connection details and check your domain has a trailing slash!  
   
