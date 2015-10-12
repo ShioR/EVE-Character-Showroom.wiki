@@ -31,8 +31,3 @@ _If you receive this error - `Fatal error: Smarty error: unable to write to $com
  * Open up `includes/config.php` with a text editor and check through the database connection details and check your domain has a trailing slash!  
   
 * That _should_ be it. Visit `http://yoursite.com` and have a look around!
-   
-
-### Cron job setup  
-
-**Please speak to me first! You need to modify the core files!**
